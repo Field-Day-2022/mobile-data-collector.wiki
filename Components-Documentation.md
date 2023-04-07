@@ -139,4 +139,4 @@ Notes on functions:
 - The variants are for controlling framer motion's animations.
 - The label array and keys are for displaying the table shown when `findPreviousLizardEntries` is tapped.
 
-Depending on the orientation of the phone, there is a `PortraitTable` and a LandscapeTable` that can be rendered when `findPreviousLizardEntries()` is tapped.
+Depending on the orientation of the phone, there is a `PortraitTable` and a `LandscapeTable` that can be rendered when `findPreviousLizardEntries()` is tapped.
