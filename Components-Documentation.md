@@ -1,12 +1,10 @@
-# Component Documentation
-
 Overall, the general purpose of `components/` is to reduce the amount of repeated code, taking advantage of DRY principles by using tailwind to custom styles as the single source of truce. Any variations will be handled in the component itself and defined as props.
 
-## `Button.jsx`
+# `Button.jsx`
 
 Takes a `prompt` and `clickHandler` as input, and has its own styling.
 
-## `ConfirmationModal.jsx`
+# `ConfirmationModal.jsx`
 
 Is meant to be used to display the form data after the user taps "Finished?" to make sure that the information is correct. 
 
@@ -18,7 +16,7 @@ Props:
 
 `displayData()` is a method that will dynamically display the modal contents based on the `modalType`. It works by first instantiating an array called `outputArray`, which will be an array of `<p>` tags representing each `dataPoint` (ex: speciesCode, mass, etc.). All branches of the if conditional comparing `modalType` to different strings are basically the same, except in the case of arthropod: it will make an additionally loop through every arthropod type of `arthropodData`, and will only display the data if it is greater than 0 (requested by the sponsor to increase readability)
 
-## `Dropdown.jsx`
+# `Dropdown.jsx`
 
 Is meant to provide a reusable component to display a list of options to the user.
 
@@ -35,15 +33,15 @@ Side note:
 
 - The error message is only rendered if `error` is a non-empty string.
 
-## `FormWrapper.jsx`
+# `FormWrapper.jsx`
 
 This component simply provides some consistent styling to all forms in the application. To see how it is used, see any of the files that end in `...Entry.jsx` and it will be wrapping the entire component.
 
-## `Navbar.jsx`
+# `Navbar.jsx`
 
 This component is on the top of the screen throughout the entire lifecycle of the application, displaying where the user is currently in the application. In addition, this component is also in charge of opening and closing the navigation pane (hamburger icon in the top left of the screen), as well as telling the application where to go when an option is pressed.
 
-## `Notification.jsx`
+# `Notification.jsx`
 
 This component is in charge of notifying the user of any messages that the developer wishes to communicate. As defined in the `useEffect` snippet,
 ```
@@ -55,7 +53,7 @@ useEffect(() => {
 ```
 when the notification is changed to something besides an empty string, the notification component will animate in and out, then will set the notification text back to an empty string. 
 
-## `NumberInput.jsx`
+# `NumberInput.jsx`
 
 This component allows the user to input numbers with various input validations enforced, depending on the props passed in.
 
@@ -73,7 +71,7 @@ Note:
 - `createInputValidator(value: string, upperBound: string): object` takes in the user's value and an upper bound (optional) and returns an object that contains various keys and their corresponding conditionals that represent various pre-specified input validations to enforce. The `inputValidation` prop is used in the `onChange` handler to determine which conditional to enforce, and if all conditionals pass, then the user's input is accepted into the application.
 - If an `error` is a non-empty string, then the entire component will be outlined in a red border and the error text will show in red as well to tell the user what they need to correct.
 
-## `PlusMinusButtons.jsx`
+# `PlusMinusButtons.jsx`
 
 This component is a wrapper that displays a + and - svg on either side of a number input to increment and decrement the value. 
 
@@ -84,7 +82,7 @@ Props:
 Notes:
 - to see this component in action, see `NewArthropodEntry.jsx`
 
-## `SingleCheckbox.jsx`
+# `SingleCheckbox.jsx`
 
 As the name implies, this component displays some text and a checkbox, allowing the user to give a boolean response.
 
@@ -95,7 +93,7 @@ Props:
 
 When the checkbox is tapped, the `onChange` handler will set the state of `value` to be the opposite of what it was before, so true will be changed to false, and false to true.
 
-## `TextInput.jsx`
+# `TextInput.jsx`
 
 This component allows the user to input text, and comes prestyled.
 
@@ -108,7 +106,7 @@ Props:
 - `maxLength`: optional value to specify the maximum length allowed, defaults to 100 characters
 - `error`: the error string that is displayed only when it is non-empty
 
-## `ToeCodeInput.jsx`
+# `ToeCodeInput.jsx`
 
 This custom component allows the user to enter toe clip codes for lizard entries. It basically is in charge of making sure that the user doesn't enter invalid data and can optionally show a table of previous lizard entries for a particular toe code if the `isRecapture` checkbox is checked.
 
