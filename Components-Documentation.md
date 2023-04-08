@@ -1,4 +1,4 @@
-Overall, the general purpose of `components/` is to reduce the amount of repeated code, taking advantage of DRY principles by using tailwind to custom styles as the single source of truce. Any variations will be handled in the component itself and defined as props.
+Overall, the general purpose of `components/` is to reduce the amount of repeated code, taking advantage of DRY principles by using tailwind to customize certain styles as the single source of truth. Any variations will be handled in the component itself and referenced through props.
 
 # `Button.jsx`
 
